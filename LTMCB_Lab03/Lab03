@@ -1,0 +1,3 @@
+_Bai05\UDPClient.Designer.cs
+// Remove this line from InitializeComponent():
+// this.labelTitle = new System.Windows.Forms.Label();

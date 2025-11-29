@@ -1,0 +1,1403 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LTMCB_Lab03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|d:\\ltmcb_lab03\\lab03_bai03\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:lab03_bai03\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|D:\\LTMCB_Lab03\\lab03_bai03\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:lab03_bai03\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|d:\\ltmcb_lab03\\lab03_bai05\\foodsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\foodsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|d:\\ltmcb_lab03\\lab03_bai03\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:lab03_bai03\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\mainformbai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\mainformbai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|d:\\ltmcb_lab03\\lab03_bai03\\mainformbai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:lab03_bai03\\mainformbai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|D:\\LTMCB_Lab03\\lab03_bai03\\mainformbai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:lab03_bai03\\mainformbai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\ticketdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\ticketdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\lab03_bai05\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\lab03_bai05\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\clientform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\clientform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|D:\\LTMCB_Lab03\\lab03_bai06\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|solutionrelative:lab03_bai06\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\serverform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\serverform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Lab03_TQ||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|D:\\LTMCB_Lab03\\lab03_bai06\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|solutionrelative:lab03_bai06\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\lab03_bai05\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\lab03_bai05\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\serverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\lab03_bai05\\mainformbai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\mainformbai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\Downloads\\ServerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\lab03_bai05\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\lab03_bai05\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:lab03_bai05\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:Lab03_Bai03\\MainFormBai03.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\lab03_bai01\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:lab03_bai01\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\lab03_bai01\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:lab03_bai01\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\lab03_bai01\\udpclient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:lab03_bai01\\udpclient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\lab03_bai01\\udpserver.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:lab03_bai01\\udpserver.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|D:\\LTMCB_Lab03\\lab03_bai06\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|solutionrelative:lab03_bai06\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|D:\\LTMCB_Lab03\\lab03_bai06\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|solutionrelative:lab03_bai06\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|D:\\LTMCB_Lab03\\lab03_bai06\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|solutionrelative:lab03_bai06\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|D:\\LTMCB_Lab03\\lab03_bai06\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B1D12F-42A5-465B-902A-1DACC46398C3}|Lab03_Bai06\\Lab03_Bai06.csproj|solutionrelative:lab03_bai06\\serverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai03\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai03\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai03\\UDPClient.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai03\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\lab03_bai03\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab03_bai03\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\lab03_bai03\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab03_bai03\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerTcpHander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\ServerTcpHander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\UDPClient.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\SqlFoodRepository1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\SqlFoodRepository1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\lab03_bai05\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab03_bai05\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\lab03_bai05\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab03_bai05\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\MonAnInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\MonAnInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai05\\UDPClient.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A231C9AA-1C67-4F63-81E4-E5AD122EA7A7}|Lab03_TQ\\Lab03_TQ.csproj|D:\\LTMCB_Lab03\\Lab03_TQ\\Lab03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A231C9AA-1C67-4F63-81E4-E5AD122EA7A7}|Lab03_TQ\\Lab03_TQ.csproj|solutionrelative:Lab03_TQ\\Lab03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\Lab03_Bai04\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:Lab03_Bai04\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:Lab03_Bai04\\MainFormBai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|D:\\LTMCB_Lab03\\Lab03_Bai03\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:Lab03_Bai03\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A231C9AA-1C67-4F63-81E4-E5AD122EA7A7}|Lab03_TQ\\Lab03_TQ.csproj|D:\\LTMCB_Lab03\\lab03_tq\\lab03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A231C9AA-1C67-4F63-81E4-E5AD122EA7A7}|Lab03_TQ\\Lab03_TQ.csproj|solutionrelative:lab03_tq\\lab03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:Lab03_Bai04\\MainFormBai04.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:Lab03_Bai04\\MainFormBai04.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:Lab03_Bai04\\Test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:Lab03_Bai04\\Test.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\Lab03_Bai05\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:Lab03_Bai05\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\MainFormBai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:Lab03_Bai05\\MainFormBai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C549F74-7827-44C2-AD06-E458D92F7CDE}|Lab03_Bai05\\Lab03_Bai05.csproj|solutionrelative:Lab03_Bai05\\MainFormBai05.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\MainFormBai01.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A231C9AA-1C67-4F63-81E4-E5AD122EA7A7}|Lab03_TQ\\Lab03_TQ.csproj|D:\\LTMCB_Lab03\\Lab03_TQ\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A231C9AA-1C67-4F63-81E4-E5AD122EA7A7}|Lab03_TQ\\Lab03_TQ.csproj|solutionrelative:Lab03_TQ\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|solutionrelative:Lab03_Bai02\\Bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|solutionrelative:Lab03_Bai02\\Bai02.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{92B5574B-DD1A-4B94-BC82-1166122C5483}|Lab03_Bai03\\Lab03_Bai03.csproj|solutionrelative:Lab03_Bai03\\MainFormBai03.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|solutionrelative:Lab03_Bai02\\Bai02.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\UDPClient.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\MainFormBai01.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\Lab03_Bai01\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:Lab03_Bai01\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|D:\\LTMCB_Lab03\\lab03_bai04\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5317205D-4911-44F0-A309-0CB2ED31ADB4}|Lab03_Bai04\\Lab03_Bai04.csproj|solutionrelative:lab03_bai04\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|D:\\LTMCB_Lab03\\lab03_bai01\\mainformbai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{811AB852-E7B8-4B82-873B-929D8FC0315F}|Lab03_Bai01\\Lab03_Bai01.csproj|solutionrelative:lab03_bai01\\mainformbai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|D:\\LTMCB_Lab03\\lab03_bai02\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4CBE2E5A-2C2B-44A4-8723-8EEE742C3E3F}|Lab03_Bai02\\Lab03_Bai02.csproj|solutionrelative:lab03_bai02\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\lab03_bai04\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab03_bai04\\udpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\lab03_bai04\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:lab03_bai04\\udpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai04\\UDPClient.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai04\\UDPClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai04\\UDPServer.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab03_Bai04\\UDPServer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoodsRepository.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\FoodsRepository.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\FoodsRepository.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\FoodsRepository.cs",
+              "RelativeToolTip": "Lab03_Bai05\\FoodsRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:37:07.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Server.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Server.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\Server.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Server.cs",
+              "RelativeToolTip": "Lab03_Bai03\\Server.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAcwFQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:32:42.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Lab03",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03",
+              "RelativeDocumentMoniker": "Lab03",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03",
+              "RelativeToolTip": "Lab03",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-16T14:52:00.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UDPServer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.cs",
+              "RelativeToolTip": "Lab03_Bai03\\UDPServer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:20:50.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServerForm.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ServerForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai04\\ServerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:03:22.096Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Server.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Server.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\Server.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Server.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai03\\Server.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:44:30.182Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Client.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\Client.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Client.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai03\\Client.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:20:55.057Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainFormBai03.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\MainFormBai03.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.cs",
+              "RelativeToolTip": "Lab03_Bai03\\MainFormBai03.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:18:31.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ClientForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.cs",
+              "RelativeToolTip": "Lab03_Bai04\\ClientForm.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAmwCQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:34:31.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainFormBai04.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\MainFormBai04.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai04\\MainFormBai04.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:09:24.728Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientForm.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ClientForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai04\\ClientForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:34:28.403Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UDPServer.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\UDPServer.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai03\\UDPServer.Designer.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAuwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:22:47.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainFormBai03.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\MainFormBai03.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai03\\MainFormBai03.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:18:07.439Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Downloads\\ServerForm.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ServerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:04:39.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UDPClient.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\UDPClient.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai03\\UDPClient.Designer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA+wAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:25:33.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UDPClient.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.cs",
+              "RelativeToolTip": "Lab03_Bai03\\UDPClient.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:20:46.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UDPClient.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.cs",
+              "RelativeToolTip": "Lab03_Bai05\\UDPClient.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:27:34.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ServerTcpHander.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerTcpHander.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\ServerTcpHander.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerTcpHander.cs",
+              "RelativeToolTip": "Lab03_Bai05\\ServerTcpHander.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAkwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:10:38.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UDPClient.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\UDPClient.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai05\\UDPClient.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAowGQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:32:24.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UDPServer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.cs",
+              "RelativeToolTip": "Lab03_Bai05\\UDPServer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:27:12.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SqlFoodRepository1.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\SqlFoodRepository1.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\SqlFoodRepository1.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\SqlFoodRepository1.cs",
+              "RelativeToolTip": "Lab03_Bai05\\SqlFoodRepository1.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAIwHUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:11:11.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UDPServer.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\UDPServer.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai05\\UDPServer.Designer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:30:12.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MonAnInfo.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MonAnInfo.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\MonAnInfo.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MonAnInfo.cs",
+              "RelativeToolTip": "Lab03_Bai05\\MonAnInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T15:18:26.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UDPClient.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\UDPClient.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.resx",
+              "RelativeToolTip": "Lab03_Bai05\\UDPClient.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-16T15:44:51.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "UDPClient.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\UDPClient.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai04\\UDPClient.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:05:20.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "UDPClient.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.cs",
+              "RelativeToolTip": "Lab03_Bai04\\UDPClient.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:00:02.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "UDPServer.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\UDPServer.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai04\\UDPServer.Designer.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwD4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:03:16.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "UDPServer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.cs",
+              "RelativeToolTip": "Lab03_Bai04\\UDPServer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:00:25.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ClientForm.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai04\\ClientForm.Designer.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAwOMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:34:37.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ServerForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.cs",
+              "RelativeToolTip": "Lab03_Bai04\\ServerForm.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAADwv9UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:03:23.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TicketData.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\TicketData.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\TicketData.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\TicketData.cs",
+              "RelativeToolTip": "Lab03_Bai04\\TicketData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:43:14.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ServerForm.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ServerForm.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai04\\ServerForm.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA0wAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:03:34.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientForm.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\ClientForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ClientForm.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai05\\ClientForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:01:28.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\ClientForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ClientForm.cs",
+              "RelativeToolTip": "Lab03_Bai05\\ClientForm.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAIA8wP8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:01:35.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ClientForm.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ClientForm.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ClientForm.resx",
+              "RelativeToolTip": "Lab03_Bai04\\ClientForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-17T18:29:26.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServerForm.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ServerForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai06\\ServerForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ServerForm.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai06\\ServerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:05:04.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ServerForm.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\ServerForm.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\ServerForm.resx",
+              "RelativeToolTip": "Lab03_Bai04\\ServerForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-17T15:06:02.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Lab03_TQ",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_TQ\\Lab03_TQ.csproj",
+              "RelativeDocumentMoniker": "Lab03_TQ\\Lab03_TQ.csproj",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_TQ\\Lab03_TQ.csproj",
+              "RelativeToolTip": "Lab03_TQ\\Lab03_TQ.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-17T16:16:21.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ServerForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai06\\ServerForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ServerForm.cs",
+              "RelativeToolTip": "Lab03_Bai06\\ServerForm.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAkwEYBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:05:05.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ServerForm.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\ServerForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerForm.cs",
+              "RelativeToolTip": "Lab03_Bai05\\ServerForm.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAkwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:43:18.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ServerForm.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\ServerForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerForm.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai05\\ServerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:22:23.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainFormBai05.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\MainFormBai05.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai05\\MainFormBai05.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:24:30.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\ClientForm.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ClientForm.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai05\\ClientForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:01:30.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ServerForm.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\ServerForm.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\ServerForm.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai05\\ServerForm.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:00:23.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MainFormBai03.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\MainFormBai03.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai03\\MainFormBai03.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:18:27.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UDPServer.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai01\\UDPServer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:59:10.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UDPClient.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.cs",
+              "RelativeToolTip": "Lab03_Bai01\\UDPClient.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:06:50.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UDPServer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.cs",
+              "RelativeToolTip": "Lab03_Bai01\\UDPServer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:59:47.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UDPClient.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai01\\UDPClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:06:45.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UDPServer.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPServer.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai01\\UDPServer.Designer.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:00:23.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UDPClient.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPClient.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai01\\UDPClient.Designer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:45:14.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UDPServer.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPServer.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPServer.resx",
+              "RelativeToolTip": "Lab03_Bai01\\UDPServer.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-17T05:53:08.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "UDPClient.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPClient.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai04\\UDPClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:59:59.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai06\\ClientForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ClientForm.cs",
+              "RelativeToolTip": "Lab03_Bai06\\ClientForm.cs",
+              "ViewState": "AgIAAEQBAAAAAAAAAAAiwFQBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:09:53.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "UDPServer.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\UDPServer.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai04\\UDPServer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:00:18.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai06\\ClientForm.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ClientForm.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai06\\ClientForm.Designer.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAAAPMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:11:17.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ClientForm.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai06\\ClientForm.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ClientForm.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai06\\ClientForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:09:49.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ServerForm.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ServerForm.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai06\\ServerForm.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai06\\ServerForm.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai06\\ServerForm.Designer.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwIQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:04:09.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Lab03.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_TQ\\Lab03.cs",
+              "RelativeDocumentMoniker": "Lab03_TQ\\Lab03.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_TQ\\Lab03.cs",
+              "RelativeToolTip": "Lab03_TQ\\Lab03.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAnwDIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:59:24.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Program.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\Program.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Program.cs",
+              "RelativeToolTip": "Lab03_Bai04\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:59:52.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "MainFormBai04.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\MainFormBai04.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.cs",
+              "RelativeToolTip": "Lab03_Bai04\\MainFormBai04.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:09:27.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Program.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\Program.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\Program.cs",
+              "RelativeToolTip": "Lab03_Bai03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:10:19.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Lab03.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_TQ\\Lab03.cs",
+              "RelativeDocumentMoniker": "Lab03_TQ\\Lab03.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_TQ\\Lab03.cs [Design]",
+              "RelativeToolTip": "Lab03_TQ\\Lab03.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:59:18.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "MainFormBai04.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\MainFormBai04.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai04\\MainFormBai04.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:09:34.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "MainFormBai04.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\MainFormBai04.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\MainFormBai04.resx",
+              "RelativeToolTip": "Lab03_Bai04\\MainFormBai04.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-16T17:09:33.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Test.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\Test.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.cs",
+              "RelativeToolTip": "Lab03_Bai04\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:04:47.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Test.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\Test.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai04\\Test.Designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:04:48.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\Program.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\Program.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\Program.cs",
+              "RelativeToolTip": "Lab03_Bai05\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:25:50.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "MainFormBai01.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\MainFormBai01.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.cs",
+              "RelativeToolTip": "Lab03_Bai01\\MainFormBai01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:04:39.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "MainFormBai05.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\MainFormBai05.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.cs",
+              "RelativeToolTip": "Lab03_Bai05\\MainFormBai05.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:24:32.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "MainFormBai05.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\MainFormBai05.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\MainFormBai05.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai05\\MainFormBai05.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:25:18.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "MainFormBai01.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\MainFormBai01.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai01\\MainFormBai01.Designer.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAywE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:53:28.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_TQ\\Program.cs",
+              "RelativeDocumentMoniker": "Lab03_TQ\\Program.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_TQ\\Program.cs",
+              "RelativeToolTip": "Lab03_TQ\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:59:27.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Bai02.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai02\\Bai02.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.cs",
+              "RelativeToolTip": "Lab03_Bai02\\Bai02.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAQwKcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:05:22.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Bai02.Designer.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.Designer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai02\\Bai02.Designer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.Designer.cs",
+              "RelativeToolTip": "Lab03_Bai02\\Bai02.Designer.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAjwE4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:05:23.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "MainFormBai03.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\MainFormBai03.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\MainFormBai03.resx",
+              "RelativeToolTip": "Lab03_Bai03\\MainFormBai03.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-16T09:19:02.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Bai02.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai02\\Bai02.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.resx",
+              "RelativeToolTip": "Lab03_Bai02\\Bai02.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-16T09:08:35.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "UDPClient.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\UDPClient.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\UDPClient.resx",
+              "RelativeToolTip": "Lab03_Bai01\\UDPClient.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-16T08:45:28.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "MainFormBai01.resx",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.resx",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\MainFormBai01.resx",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.resx",
+              "RelativeToolTip": "Lab03_Bai01\\MainFormBai01.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-30T06:54:08.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\Program.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\Program.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\Program.cs",
+              "RelativeToolTip": "Lab03_Bai01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:53:51.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Test.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai04\\Test.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai04\\Test.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai04\\Test.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:04:44.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UDPServer.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPServer.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai05\\UDPServer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:27:10.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UDPClient.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai05\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai05\\UDPClient.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai05\\UDPClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:27:30.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "MainFormBai01.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai01\\MainFormBai01.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai01\\MainFormBai01.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai01\\MainFormBai01.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:53:26.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UDPServer.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\UDPServer.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPServer.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai03\\UDPServer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:20:26.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UDPClient.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai03\\UDPClient.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai03\\UDPClient.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai03\\UDPClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:20:41.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Bai02.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.cs",
+              "RelativeDocumentMoniker": "Lab03_Bai02\\Bai02.cs",
+              "ToolTip": "D:\\LTMCB_Lab03\\Lab03_Bai02\\Bai02.cs [Design]",
+              "RelativeToolTip": "Lab03_Bai02\\Bai02.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:05:17.184Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

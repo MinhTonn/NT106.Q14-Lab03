@@ -1,0 +1,13 @@
+D:\LTMCB_Lab03\Lab03_Bai06\bin\Debug\Lab03_Bai06.exe.config
+D:\LTMCB_Lab03\Lab03_Bai06\bin\Debug\Lab03_Bai06.exe
+D:\LTMCB_Lab03\Lab03_Bai06\bin\Debug\Lab03_Bai06.pdb
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.csproj.AssemblyReference.cache
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.Properties.Resources.resources
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.csproj.GenerateResource.cache
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.csproj.CoreCompileInputs.cache
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.exe
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.pdb
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.exe.config
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.ClientForm.resources
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.ServerForm.resources
+D:\LTMCB_Lab03\Lab03_Bai06\obj\Debug\Lab03_Bai06.MainFormBai06.resources

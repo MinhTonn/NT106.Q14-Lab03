@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A231C9AA-1C67-4F63-81E4-E5AD122EA7A7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Lab03_TQ</RootNamespace>
+    <AssemblyName>Lab03_TQ</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Lab03.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Lab03.Designer.cs">
+      <DependentUpon>Lab03.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Lab03.resx">
+      <DependentUpon>Lab03.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Lab03_Bai01\Lab03_Bai01.csproj">
+      <Project>{811ab852-e7b8-4b82-873b-929d8fc0315f}</Project>
+      <Name>Lab03_Bai01</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Lab03_Bai02\Lab03_Bai02.csproj">
+      <Project>{4cbe2e5a-2c2b-44a4-8723-8eee742c3e3f}</Project>
+      <Name>Lab03_Bai02</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Lab03_Bai03\Lab03_Bai03.csproj">
+      <Project>{92b5574b-dd1a-4b94-bc82-1166122c5483}</Project>
+      <Name>Lab03_Bai03</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Lab03_Bai04\Lab03_Bai04.csproj">
+      <Project>{5317205d-4911-44f0-a309-0cb2ed31adb4}</Project>
+      <Name>Lab03_Bai04</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Lab03_Bai05\Lab03_Bai05.csproj">
+      <Project>{0c549f74-7827-44c2-ad06-e458d92f7cde}</Project>
+      <Name>Lab03_Bai05</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Lab03_Bai06\Lab03_Bai06.csproj">
+      <Project>{19b1d12f-42a5-465b-902a-1dacc46398c3}</Project>
+      <Name>Lab03_Bai06</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

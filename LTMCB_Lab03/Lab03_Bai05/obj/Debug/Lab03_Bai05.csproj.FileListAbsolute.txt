@@ -1,0 +1,16 @@
+D:\LTMCB_Lab03\Lab03_Bai05\bin\Debug\Lab03_Bai05.exe.config
+D:\LTMCB_Lab03\Lab03_Bai05\bin\Debug\Lab03_Bai05.exe
+D:\LTMCB_Lab03\Lab03_Bai05\bin\Debug\Lab03_Bai05.pdb
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.csproj.AssemblyReference.cache
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.Properties.Resources.resources
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.csproj.GenerateResource.cache
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.csproj.CoreCompileInputs.cache
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.exe
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.pdb
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.exe.config
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.MainFormBai05.resources
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.ClientForm.resources
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Bai05.ServerForm.resources
+D:\LTMCB_Lab03\Lab03_Bai05\bin\Debug\Newtonsoft.Json.dll
+D:\LTMCB_Lab03\Lab03_Bai05\bin\Debug\Newtonsoft.Json.xml
+D:\LTMCB_Lab03\Lab03_Bai05\obj\Debug\Lab03_Ba.F916AF6C.Up2Date
